@@ -11,7 +11,7 @@ workflows:
         distribution_type: app_store
         bundle_identifier: com.vlvpoins
       vars:
-        APP_STORE_APPLE_ID: "mainvertie@full-access-trading-develop.icu"
+        APP_STORE_APPLE_ID: "nertbelerot@digital-soluciones-informaticas.icu"
         APP_STORE_CONNECT_API_PRIVATE_KEY: "MIGTAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBHkwdwIBAQQgG85b+1Yq6dA6UzkK8Ip2gR3fXBii4UJ/X3ZOys4iC+6gCgYIKoZIzj0DAQehRANCAARtrRMgqi88jLzH0/c8AxGJh+rTnM1h/fAfM8x5pAtPKzdRFwW3gIAPBzpTEb7AQG4mgCgw9nTyRCUXC+jMNFJW"
         APP_STORE_CONNECT_API_KEY_ID: "MBF2GHYNZG" 
         BUNDLE_ID: "com.vlvpoins"
@@ -76,7 +76,7 @@ workflows:
         script: |
           cd $CM_BUILD_DIR/ios
           LATEST_BUILD_NUMBER=$(app-store-connect get-latest-app-store-build-number "$APP_STORE_APPLE_ID")
-          agvtool new-version -all 1
+          agvtool new-version -all 2
       - name: Build ipa for distribution
         script: |
           xcode-project build-ipa \
