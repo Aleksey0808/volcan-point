@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "510553046468",
+    "project_id": "volcan-point",
+    "storage_bucket": "volcan-point.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:510553046468:android:0396eeb92ec0dd185bb891",
+        "android_client_info": {
+          "package_name": "com.vvolcannnpoiintt"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC3tPTgX_LPYZQyJillwtlw_K1-T2OwDd0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
