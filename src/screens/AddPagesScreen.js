@@ -16,6 +16,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { useGame } from '../context/GameContext';
 import Header from '../components/Header';
 import SuccessfullyModal from '../components/SuccessfullyModal';
+import LinearGradient from 'react-native-linear-gradient';
 
 const AddPagesScreen = ({ navigation, route }) => {
   const { books, goals, updateBook } = useGame();
@@ -43,10 +44,10 @@ const AddPagesScreen = ({ navigation, route }) => {
   };
 
   return (
-    <ImageBackground
-        source={require('../../assets/background2.png')}
-        style={{flex: 1}}
-      >
+   <LinearGradient
+                 colors={['#3d3a5aff', '#4b5664ff']}
+                 style={{flex: 1}}
+               >
       <SafeAreaView style={styles.container}>
         <Header navigation={navigation} type={true} />
 
@@ -126,7 +127,7 @@ const AddPagesScreen = ({ navigation, route }) => {
             navigation={navigation}
           />
       </SafeAreaView>
-    </ImageBackground>
+    </LinearGradient>
   )
 };
 

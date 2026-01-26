@@ -17,6 +17,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import dayjs from 'dayjs';
 import Header from '../components/Header';
 import * as Progress from 'react-native-progress';
+import LinearGradient from 'react-native-linear-gradient';
 
 const { width } = Dimensions.get('window');
 
@@ -88,10 +89,10 @@ const ReadBookScreen = ({ navigation, route }) => {
   };
 
   return (
-    <ImageBackground
-        source={require('../../assets/background.png')}
-        style={{flex: 1}}
-      >
+    <LinearGradient
+                             colors={['#3d3a5aff', '#4b5664ff']}
+                             style={{flex: 1}}
+                           >
       <SafeAreaView style={styles.container}> 
         <ScrollView 
           style={{flex: 1}}
@@ -190,7 +191,7 @@ const ReadBookScreen = ({ navigation, route }) => {
          </View>
          
       </SafeAreaView>
-    </ImageBackground>
+    </LinearGradient>
   );
 };
 

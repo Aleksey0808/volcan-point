@@ -10,6 +10,7 @@ import {
   ImageBackground,
   Pressable
 } from 'react-native';
+import LinearGradient from 'react-native-linear-gradient';
 
 const WelcomeScreen = ({ navigation }) => {
   const [step, setStep] = useState(0);
@@ -42,10 +43,10 @@ const WelcomeScreen = ({ navigation }) => {
 
   return (
     <Pressable onPress={handleNext} style={{ flex: 1 }}>
-      <ImageBackground
-            source={require('../../assets/welcome/background.png')}
-            style={styles.backgroundImg}
-          >
+        <LinearGradient
+          colors={['#3d3a5aff', '#4b5664ff']}
+          style={styles.backgroundImg}
+        >
       <ScrollView
         style={{flex: 1}}
         showsVerticalScrollIndicator={false}
@@ -68,7 +69,7 @@ const WelcomeScreen = ({ navigation }) => {
           ))}
         </View>
       </ScrollView>
-    </ImageBackground>
+    </LinearGradient>
     </Pressable>
   );
 };

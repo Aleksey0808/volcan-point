@@ -14,6 +14,7 @@ import {
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useGame } from '../context/GameContext';
 import Header from '../components/Header';
+import LinearGradient from 'react-native-linear-gradient';
 
 const SessionScreen = ({ navigation, route }) => {
   const { books, goals, updateBook } = useGame();
@@ -29,8 +30,8 @@ const SessionScreen = ({ navigation, route }) => {
   };
 
   return (
-    <ImageBackground
-        source={require('../../assets/background2.png')}
+    <LinearGradient
+        colors={['#3d3a5aff', '#4b5664ff']}
         style={{flex: 1}}
       >
       <SafeAreaView style={styles.container}>
@@ -75,7 +76,7 @@ const SessionScreen = ({ navigation, route }) => {
           </View> 
         }
       </SafeAreaView>
-    </ImageBackground>
+    </LinearGradient>
   )
 };
 

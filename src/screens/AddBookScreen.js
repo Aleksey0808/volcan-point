@@ -14,6 +14,7 @@ import * as ImagePicker from 'expo-image-picker';
 import { useGame } from '../context/GameContext';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import Header from '../components/Header';
+import LinearGradient from 'react-native-linear-gradient';
 
 const AddBookScreen = ({ navigation, route }) => {
   const { books, goals, addBook } = useGame();
@@ -69,10 +70,10 @@ const AddBookScreen = ({ navigation, route }) => {
   console.log('form', form)
 
   return (
-    <ImageBackground
-        source={require('../../assets/background.png')}
-        style={{flex: 1}}
-      >
+    <LinearGradient
+                     colors={['#3d3a5aff', '#4b5664ff']}
+                     style={{flex: 1}}
+                   >
       <SafeAreaView style={{ flex: 1 }}>
         <Header navigation={navigation} type={true} />
         <ScrollView contentContainerStyle={styles.scrollContainer}>
@@ -127,7 +128,7 @@ const AddBookScreen = ({ navigation, route }) => {
             <Text style={styles.saveButtonText}>Save Book</Text>
           </TouchableOpacity>
       </SafeAreaView>
-    </ImageBackground>
+    </LinearGradient>
   );
 };
 

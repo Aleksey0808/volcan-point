@@ -10,6 +10,7 @@ import {
   ActivityIndicator
 } from 'react-native';
 import * as Updates from "expo-updates";
+import LinearGradient from 'react-native-linear-gradient';
 
 const PreviewScreen = ({ navigation }) => {
   
@@ -34,14 +35,14 @@ const PreviewScreen = ({ navigation }) => {
   }, [navigation]);
 
   return (
-    <ImageBackground
-      source={require('../../assets/loading.png')}
+    <LinearGradient
+      colors={['#3d3a5aff', '#4b5664ff']}
       style={styles.backgroundImg}
     >
       <View style={styles.progressContainer}>
         <ActivityIndicator size={40} />
       </View>
-    </ImageBackground>
+    </LinearGradient>
   );
 };
 

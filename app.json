@@ -1,15 +1,15 @@
 {
   "expo": {
-    "name": "VLC Point", 
-    "slug": "volcanpoint",
-    "scheme": "volcanpoint",
+    "name": "Road Poin",
+    "slug": "roadpoin",
+    "scheme": "roadpoin",
     "version": "1.0.0",
     "orientation": "default",
-    "icon": "./assets/logoIos.png",
+    "icon": "./assets/newLogoDouble.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
     "splash": {
-      "image": "./assets/logoIos.png",
+      "image": "./assets/newLogoDouble.png",
       "resizeMode": "contain",
       "backgroundColor": "#ffffff"
     },
@@ -36,18 +36,18 @@
           }
         ]
       },
-      "bundleIdentifier": "com.vlvpoins",
+      "bundleIdentifier": "com.rrropoiintt",
       "associatedDomains": [
-        "volcanpoint.onelink.me"
+        "roadpoin.onelink.me"
       ]
     },
     "android": {
       "workflow": "managed",
       "adaptiveIcon": {
-        "foregroundImage": "./assets/logoIos.png",
+        "foregroundImage": "./assets/newLogoDouble.png",
         "backgroundColor": "#ffffff"
       },
-      "package": "com.vlvpoins",
+      "package": "com.rrropoiintt",
       "permissions": [
         "com.google.android.gms.permission.AD_ID",
         "android.permission.CAMERA",
@@ -60,7 +60,7 @@
       "googleServicesFile": "./app/google-services.json"
     },
     "web": {
-      "favicon": "./assets/logoIos.png"
+      "favicon": "./assets/newLogoDouble.png"
     },
     "plugins": [
       "@react-native-firebase/app",
@@ -97,21 +97,22 @@
             "enableMinifyInReleaseBuilds": true
           }
         }
-      ]
+      ],
+      "react-native-appsflyer"
     ],
     "extra": {
       "eas": {
-        "projectId": "07c08c35-e0b3-45a6-9168-2f66d416debd",
+        "projectId": "24a093ea-61a1-4ace-8dc4-c4d85b9d7331",
         "build": {
           "experimental": {
             "ios": {
               "appExtensions": [
                 {
                   "targetName": "OneSignalNotificationServiceExtension",
-                  "bundleIdentifier": "com.vlvpoins.OneSignalNotificationServiceExtension",
+                  "bundleIdentifier": "com.rrropoiintt.OneSignalNotificationServiceExtension",
                   "entitlements": {
                     "com.apple.security.application-groups": [
-                      "group.com.vlvpoins.onesignal"
+                      "group.com.rrropoiintt.onesignal"
                     ]
                   }
                 }
@@ -124,9 +125,9 @@
     "runtimeVersion": "1.0.0",
     "updates": {
       "requestHeaders": {
-        "expo-channel-name": "volcanpoint"
+        "expo-channel-name": "roadpoin"
       },
-      "url": "https://u.expo.dev/07c08c35-e0b3-45a6-9168-2f66d416debd"
+      "url": "https://u.expo.dev/24a093ea-61a1-4ace-8dc4-c4d85b9d7331"
     }
   }
 }

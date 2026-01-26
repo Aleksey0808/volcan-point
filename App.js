@@ -30,7 +30,7 @@ const TabNavigator = () => {
       screenOptions={({ route }) => ({
         tabBarIcon: ({ color, size, focused }) => {
           let icon;
-          let iconColor = focused ? '#FFC5CA' : null; 
+          let iconColor = focused ? '#fff30aff' : null; 
 
           if (route.name === 'HomeTab') {
             icon = books;
@@ -104,7 +104,7 @@ export default function App() {
 
 const styles = StyleSheet.create({
   tabBar: {
-    backgroundColor: "#fff", 
+    backgroundColor: "#494848ff", 
     position: "absolute",
     height: 80,
     marginBottom: 40,
@@ -128,6 +128,6 @@ const styles = StyleSheet.create({
     fontSize: 12,
     fontWeight: '600',
     marginTop: 4,
-    color: '#574AB1'
+    color: '#ffffffff'
   },
 });

@@ -16,6 +16,7 @@ import {
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useGame } from '../context/GameContext';
 import SuccessfullyModal from '../components/SuccessfullyModal';
+import LinearGradient from 'react-native-linear-gradient';
 
 const SettingsScreen = ({ navigation }) => {
   const [counter, setCounter] = useState(0);
@@ -25,7 +26,7 @@ const SettingsScreen = ({ navigation }) => {
   // console.log('goals', goals)
 
   const handleTermsPress = () => {
-      Linking.openURL('https://blatqapp.click/vlcpoint-policy');
+      Linking.openURL('https://playland.icu/roadpoint-policy');
     };
 
   const handleSave = () => {
@@ -43,10 +44,10 @@ const SettingsScreen = ({ navigation }) => {
   };
 
   return (
-    <ImageBackground
-        source={require('../../assets/background.png')}
-        style={{flex: 1}}
-      >
+    <LinearGradient
+              colors={['#3d3a5aff', '#4b5664ff']}
+              style={{flex: 1}}
+            >
       <SafeAreaView style={styles.container}>
         <ScrollView 
           showsVerticalScrollIndicator={false}
@@ -128,7 +129,7 @@ const SettingsScreen = ({ navigation }) => {
           />
         </ScrollView>
       </SafeAreaView>
-    </ImageBackground>
+    </LinearGradient>
   )
 };
 
@@ -160,7 +161,7 @@ const styles = StyleSheet.create({
     marginTop: 20,
   },
   containerGoal: {
-    backgroundColor: '#BD64F1',
+    backgroundColor: '#3fb309ff',
     borderRadius: 16,
     padding: 10,
     width: '100%',
